@@ -1,0 +1,25 @@
+# 网站的全局配置
+site_name: "多元统计分析"
+site_author: "宋煊鹏"
+site_description: "鞍山师范学院本科生课程——多元统计分析课件"
+
+# 主题配置 (使用我们安装的 Material 主题)
+theme:
+  name: material
+  language: zh  # 将主题语言设置为中文
+  palette:
+    # 配色方案，可以尝试 primary: 'teal' 等
+    primary: 'indigo'
+    accent: 'indigo'
+  features:
+    - navigation.tabs # 使用顶部标签页作为导航
+    - navigation.top # 返回顶部按钮
+    - content.code.copy # 代码块一键复制按钮
+
+# 导航菜单配置 (这是核心！)
+# 在这里定义你的课程结构
+nav:
+  - '课程首页': 'index.md'
+  - '第一章：Introduction': '01_Introduction.md'
+  - '第二章：Matrix Algebra': '02_Matrix_Algebra.md'
+  - '关于本站': 'about.md'
